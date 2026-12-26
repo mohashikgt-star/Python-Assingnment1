@@ -14,7 +14,7 @@ final_result = result + string3
 print(final_result)
 
 # SECTION 2: STRING SLICING AND INDEXING
-text = "Hello Zara, welcome to Python programming"
+text = "Hello Ashik, welcome to Python programming"
 
 print(text[0])
 print(text[-1])
